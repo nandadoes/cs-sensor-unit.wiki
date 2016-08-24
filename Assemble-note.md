@@ -1,5 +1,4 @@
- # How to:    
-
+### How to:    
       _Cs-Shield-L2 schematic:_ 
       ![shieldL2_sch.png](http://nandadoes.com/download_seeds/docu_media/shieldL2_sch_gpl.png)     
       <br/>
