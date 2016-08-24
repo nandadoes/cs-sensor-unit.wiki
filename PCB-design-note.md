@@ -1,12 +1,12 @@
 ### How to:    
-      _Cs-Shield-L2 schematic:_ 
-      ![shieldL2_sch.png](http://nandadoes.com/download_seeds/docu_media/shieldL2_sch_gpl.png)     
-      <br/>
-      _Cs-Shield-L2 double-sided board design:_        
-    <img src="http://nandadoes.com/download_seeds/docu_media/shieldL2_brd.png" width="500">
-    <br/>   
-    _CS shield-L2 top (left) and bottom (right) sides:_    
-    ![shieldL2_print](http://nandadoes.com/download_seeds/docu_media/shieldL2_print.jpg)     
+_Cs-Shield-L2 schematic:_ 
+![shieldL2_sch.png](http://nandadoes.com/download_seeds/docu_media/shieldL2_sch_gpl.png)     
+<br/>
+_Cs-Shield-L2 double-sided board design:_        
+<img src="http://nandadoes.com/download_seeds/docu_media/shieldL2_brd.png" width="500">
+<br/>   
+_CS shield-L2 top (left) and bottom (right) sides:_    
+![shieldL2_print](http://nandadoes.com/download_seeds/docu_media/shieldL2_print.jpg)     
     <br/>
       _Cs-Shield-L4 schematic:_       
      ![shieldL4_sch.png](http://nandadoes.com/download_seeds/docu_media/shieldL4_sch_gpl.png)   
