@@ -1,4 +1,4 @@
-### Required hardware:
+### Component list:
 * 1 of [Arduino or Genuino Mega 2560](https://www.arduino.cc/en/Main/ArduinoBoardMega2560)   
 <img src="http://www.nandadoes.com/download_seeds/docu_media/mega.jpg" width="500">     
 
