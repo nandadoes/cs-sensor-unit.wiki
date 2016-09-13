@@ -2,7 +2,7 @@ There must be other simpler ways to convert a text file to json format as mentio
 
 ## Required software:
 * R
-* jsonlite package
+* [jsonlite](https://cran.r-project.org/web/packages/jsonlite/jsonlite.pdf) package
 
 ## How to:
 
