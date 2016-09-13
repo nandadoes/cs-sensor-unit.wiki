@@ -1,4 +1,4 @@
-As mentioned by Hamed there are simpler ways to convert a text file to json format. However, I am comfortable with R language so this guide is based on R script.
+As mentioned by Hamed there must be many simpler ways to convert a text file to json format. However, I am comfortable with R language so this guide is based on the R script I used.
 
 ## Required software:
 * [R](https://www.r-project.org/)
