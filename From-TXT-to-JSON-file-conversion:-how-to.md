@@ -12,7 +12,7 @@ There must be other simpler ways to convert a text file to json format as mentio
 Now the new 'batch.csv' appears in the same folder where all the .TXT files are.    
   
 2) Import the content of batch.csv into a dataframe using the following function and parameters of readings. Details are described in [readme](https://github.com/nandadoes/cs-sensor-unit/blob/master/data/readme.md)
-> d <- read.table("<foldername>/batch.csv", sep=",", col.names=c("id", "l", "at", "ah", "st", "sh", "ap", "v"))   
+> d <- read.table("<foldername>/batch.csv", sep=",", col.names=c("id", "light", "airTemp", "airHum", "soilTemp", "soilHum", "airPress", "remainV"))   
 
 Now each line content should be stored in the frame like this:
 > .....          
