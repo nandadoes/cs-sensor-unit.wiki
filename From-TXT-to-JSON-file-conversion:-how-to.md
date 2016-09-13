@@ -4,4 +4,5 @@ How to:
 
 1) Batch all .TXT files into a .CSV file using Terminal with the following syntax: 
 > cat *.TXT >batch.csv
+
 Now batch.csv appear in the same folder where all the .TXT files are
