@@ -2,5 +2,6 @@ There must be other simpler ways to convert a text file to json format as mentio
 
 How to:
 
-1) Batch all .TXT files into a .CSV file using in Terminal using the following syntax:
-> cat *.TXT >_merged.csv
+1) Batch all .TXT files into a .CSV file using Terminal with the following syntax: 
+> cat *.TXT >batch.csv
+Now batch.csv appear in the same folder where all the .TXT files are
