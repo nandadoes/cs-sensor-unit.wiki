@@ -25,4 +25,4 @@ Now each line content should be stored in the frame like this:
 3) Export to JSON format using jsonlite library
 > write(json_data, "seeds01.json")
 
-R script can be download from [export_json.R](https://github.com/nandadoes/cs-sensor-unit/blob/master/data/export_json.R)
+R script can be downloaded from [export_json.R](https://github.com/nandadoes/cs-sensor-unit/blob/master/data/export_json.R)
