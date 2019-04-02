@@ -45,7 +45,7 @@
 <img src="https://a.pololu-files.com/picture/0J5492.1200.jpg?a67eb2612201bcb0753fdec17b0de2ea" width="150">
 
 * 2 of [SPDT Ultraminiature Slide Switch](https://www.rapidonline.com/taiway-1260-ultraminiature-slide-switches-60329)    
-<img src="https://static.rapidonline.com/catalogueimages/Product/S76-0303P01WL.jpg" width="50">
+<img src="https://www.rapidonline.com/taiway-1260-ultraminiature-slide-switches-60329" width="50">
 
 * 1 of [RVFM S251A SPDT Right Angle PCB Slide Switch](https://www.rapidonline.com/rvfm-s251a-spdt-right-angle-pcb-slide-switch-76-0205)            
 <img src="https://static.rapidonline.com/catalogueimages/Module/M030268P01WL.jpg" width="150">
