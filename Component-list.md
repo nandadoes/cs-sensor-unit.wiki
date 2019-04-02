@@ -1,15 +1,27 @@
 ### Component list:
 * 1 of [Arduino or Genuino Mega 2560](https://www.arduino.cc/en/Main/ArduinoBoardMega2560)   
-<img src="http://www.nandadoes.com/download_seeds/docu_media/mega.jpg" width="500">     
+<img src="http://www.nandadoes.com/download_seeds/docu_media/mega.jpg" width="500">--->
+<img src="https://drive.google.com/uc?export=view&id=1cu75xukk9-kz4LuZLyOZbgid0VnpTITe" width="550"> 
+<br />
 
+     
 * 1 of CS sensor unit stackable shield-L2    
-<img src="http://nandadoes.com/download_seeds/docu_media/sheildL2_print_cleanBG_top.jpg" width="250">
+<img src="http://nandadoes.com/download_seeds/docu_media/sheildL2_print_cleanBG_top.jpg" width="250">--->
+<img src="https://drive.google.com/uc?export=view&id=19miH-2zEFd1sJZwcrbmjP8afrNgsZbmG" width="550"> 
+<br />
+
 
 * 1 of CS sensor unit stackable shield-L4   
-<img src="http://www.nandadoes.com/download_seeds/docu_media/sheildL4_print_cleanBG_top.jpg" width="250">
+<img src="http://www.nandadoes.com/download_seeds/docu_media/sheildL4_print_cleanBG_top.jpg" width="250">--->
+<img src="https://drive.google.com/uc?export=view&id=1qkeJVutKpNpJdVTtlLYrH6XEL-rmP0Ne" width="550"> 
+<br />
+
 
 * 1 of [Cooking Hacks 3G/GPRS shield for Arduino and 3G antenna](https://www.cooking-hacks.com/documentation/tutorials/3g-gps-shield-arduino-raspberry-pi-tutorial/)   
-![image](http://www.nandadoes.com/download_seeds/docu_media/3g_shield.jpg)
+![image](http://www.nandadoes.com/download_seeds/docu_media/3g_shield.jpg)--->
+<img src="https://drive.google.com/uc?export=view&id=1mf4wBEUGWwWJzmPakRKdTMwv8DeuBNaP" width="550"> 
+<br />
+
 
 * 1 of [Adafruit BMP180 barometric sensor breakout](https://www.adafruit.com/product/1603)    
 <img src="https://cdn-shop.adafruit.com/1200x900/1603-03.jpg" width="150">
