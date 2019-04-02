@@ -70,8 +70,7 @@
 <img src="http://uk.rs-online.com/largeimages/F3617689-01.jpg" width="100">
 
 * 1 of [5V piezo tranducer](http://cpc.farnell.com/pro-signal/abt-402-rc/piezo-transducer-5v-pcb/dp/LS03781?CMP=CPC-PLA)   
-<img src="http://cpc.farnell.com/productimages/standard/en_GB/102240105-40.jpg" width="50">
-
+<img src="https://drive.google.com/uc?export=view&id=1lM7VneW8MKbNqmg5FKmrEuIvtERs9Dks" width="150"> 
 * Some hot glue and PVC fasteners
 
 * Some PCB pin headers and sockets
