@@ -52,10 +52,9 @@
 <img src="https://drive.google.com/uc?export=view&id=1G8mexPrEOkYJK84gkCKos404NwhlIm-L" width="150"> 
 
 * 7 of [1/4W 10KΩ 5% resistor](http://www.tandyonline.co.uk/10k-1-4w-5-carbon-film-resistor-5pk.html)   
-<img <img src="https://drive.google.com/uc?export=view&id=1O0b1J-yWMWihygliZ4ptFgob9NPyHCwx" width="150"> 
+<img src="https://drive.google.com/uc?export=view&id=1O0b1J-yWMWihygliZ4ptFgob9NPyHCwx" width="150"> 
 
 * 2 of [1/4W 2.2KΩ 5% resistor](http://www.tandyonline.co.uk/2-2k-1-4w-5-carbon-film-resistor-5pk.html)   
-<img src="http://www.tandyonline.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/7/271-1325-2.2k-carbon-resistors.png" width="150">
 <img src="https://drive.google.com/uc?export=view&id=1qC2_HwEldEICSeWwKfTm2OhdhOteArsZ" width="150">
 
 * 2 of [CDIL 2N2222A NPN Transistor General Purpose RF](https://www.rapidonline.com/Electronic-Components/CDIL-2N2222A-NPN-Transistor-General-Purpose-RF-81-0256?IncVat=1&gclid=CO6mrafDyM4CFRa3Gwodg6kPbQ)     
