@@ -1,24 +1,24 @@
 ### Component list:
 * 1 of [Arduino or Genuino Mega 2560](https://www.arduino.cc/en/Main/ArduinoBoardMega2560)   
-<img src="http://www.nandadoes.com/download_seeds/docu_media/mega.jpg" width="500">--->
+<!---<img src="http://www.nandadoes.com/download_seeds/docu_media/mega.jpg" width="500">--->
 <img src="https://drive.google.com/uc?export=view&id=1cu75xukk9-kz4LuZLyOZbgid0VnpTITe" width="550"> 
 <br />
 
      
 * 1 of CS sensor unit stackable shield-L2    
-<img src="http://nandadoes.com/download_seeds/docu_media/sheildL2_print_cleanBG_top.jpg" width="250">--->
+<!---<img src="http://nandadoes.com/download_seeds/docu_media/sheildL2_print_cleanBG_top.jpg" width="250">--->
 <img src="https://drive.google.com/uc?export=view&id=19miH-2zEFd1sJZwcrbmjP8afrNgsZbmG" width="550"> 
 <br />
 
 
 * 1 of CS sensor unit stackable shield-L4   
-<img src="http://www.nandadoes.com/download_seeds/docu_media/sheildL4_print_cleanBG_top.jpg" width="250">--->
+<!---<img src="http://www.nandadoes.com/download_seeds/docu_media/sheildL4_print_cleanBG_top.jpg" width="250">--->
 <img src="https://drive.google.com/uc?export=view&id=1qkeJVutKpNpJdVTtlLYrH6XEL-rmP0Ne" width="550"> 
 <br />
 
 
 * 1 of [Cooking Hacks 3G/GPRS shield for Arduino and 3G antenna](https://www.cooking-hacks.com/documentation/tutorials/3g-gps-shield-arduino-raspberry-pi-tutorial/)   
-![image](http://www.nandadoes.com/download_seeds/docu_media/3g_shield.jpg)--->
+<!---![image](http://www.nandadoes.com/download_seeds/docu_media/3g_shield.jpg)--->
 <img src="https://drive.google.com/uc?export=view&id=1mf4wBEUGWwWJzmPakRKdTMwv8DeuBNaP" width="550"> 
 <br />
 
@@ -45,7 +45,8 @@
 <img src="https://a.pololu-files.com/picture/0J5492.1200.jpg?a67eb2612201bcb0753fdec17b0de2ea" width="150">
 
 * 2 of [SPDT Ultraminiature Slide Switch](https://www.rapidonline.com/taiway-1260-ultraminiature-slide-switches-60329)    
-<img src="https://www.rapidonline.com/taiway-1260-ultraminiature-slide-switches-60329" width="50">
+<!---<img src="https://www.rapidonline.com/taiway-1260-ultraminiature-slide-switches-60329" width="50">--->
+<img src="https://drive.google.com/uc?export=view&id=13gLlSUpEubXjZEMTJm2T9cUmH_Nr4pbH" width="150"> 
 
 * 1 of [RVFM S251A SPDT Right Angle PCB Slide Switch](https://www.rapidonline.com/rvfm-s251a-spdt-right-angle-pcb-slide-switch-76-0205)            
 <img src="https://static.rapidonline.com/catalogueimages/Module/M030268P01WL.jpg" width="150">
