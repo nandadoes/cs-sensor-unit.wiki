@@ -19,13 +19,13 @@ _CS shield-L2 top (left) and bottom (right) sides:_
 <img src="https://drive.google.com/uc?export=view&id=1mpDi8bJxo4PYyMOwX4IrC8eekOlbg_yO" width="550">
 <br />  
 
-     _Cs-Shield-L4 board design:_             
-     <!---<img src="http://nandadoes.com/download_seeds/docu_media/shieldL4_brd.png" width="500">--->
-     <img src="https://drive.google.com/uc?export=view&id=1oq6HEfry__OjZaE1xr6zMwdOSxLRY8ap" width="550">  
-     <br/>      
+_Cs-Shield-L4 board design:_             
+<!---<img src="http://nandadoes.com/download_seeds/docu_media/shieldL4_brd.png" width="500">--->
+<img src="https://drive.google.com/uc?export=view&id=1oq6HEfry__OjZaE1xr6zMwdOSxLRY8ap" width="550">  
+<br />      
 
-     _CS shield-L4 top (left) and bottom (right) sides:_     
-     <!---![shieldL4_print](http://nandadoes.com/download_seeds/docu_media/shieldL4_print.jpg)--->
-     <img src="https://drive.google.com/uc?export=view&id=1doPfp_HUWhuFlEjo6aYyQjLVVZ7zYV2S" width="550">     
-     <br/> 
+_CS shield-L4 top (left) and bottom (right) sides:_     
+<!---![shieldL4_print](http://nandadoes.com/download_seeds/docu_media/shieldL4_print.jpg)--->
+<img src="https://drive.google.com/uc?export=view&id=1doPfp_HUWhuFlEjo6aYyQjLVVZ7zYV2S" width="550">     
+<br /> 
       
